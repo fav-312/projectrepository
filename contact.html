@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Get in touch with Cynthia's Kitchen." />
+    <title>Contact | Cynthia's Kitchen</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="nav-wrap">
+        <a class="brand" href="index.html">Cynthia's <span>Kitchen</span></a
+        ><button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Open navigation"
+        >
+          ☰ Menu
+        </button>
+        <nav class="nav-links" id="site-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a><a href="about.html">About us</a
+          ><a href="service.html">Menu</a
+          ><a href="contact.html" aria-current="page">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <p class="eyebrow">We'd love to hear from you</p>
+          <h1>Say hello.</h1>
+          <p>
+            Have a question, planning a gathering, or just want to tell us what
+            you loved? Drop us a note.
+          </p>
+        </div>
+      </section>
+      <section class="section" style="padding-top: 16px">
+        <div class="container contact-grid">
+          <aside class="contact-details">
+            <p class="eyebrow">Get in touch</p>
+            <h2 style="font-size: 2rem">Come by, call or write.</h2>
+            <div class="contact-detail">
+              <strong>Email</strong
+              ><a href="mailto:favouraguoru613@gmail.com"
+                >favouraguoru613@gmail.com</a
+              >
+            </div>
+            <div class="contact-detail">
+              <strong>Phone</strong
+              ><a href="tel:+2349073278201">+234 907 327 8201</a>
+            </div>
+            <p class="notice" style="margin-top: 20px">
+              For orders, please contact us directly by phone or email.
+            </p>
+          </aside>
+          <form id="contactform" class="contact-form">
+            <div class="form-field">
+              <label for="name">Your name</label
+              ><input
+                type="text"
+                id="name"
+                name="name"
+                autocomplete="name"
+                placeholder="e.g. Ada Okafor"
+                required
+                minlength="2"
+              />
+            </div>
+            <div class="form-field">
+              <label for="email">Email address</label
+              ><input
+                type="email"
+                id="email"
+                name="email"
+                autocomplete="email"
+                placeholder="you@example.com"
+                required
+              />
+            </div>
+            <div class="form-field">
+              <label for="subject">Subject</label
+              ><input
+                type="text"
+                id="subject"
+                name="subject"
+                placeholder="What would you like to talk about?"
+                required
+              />
+            </div>
+            <div class="form-field">
+              <label for="message">Message</label
+              ><textarea
+                id="message"
+                name="message"
+                placeholder="Write your message here…"
+                required
+                minlength="10"
+              ></textarea>
+            </div>
+            <button class="button" type="submit">
+              Prepare message <span aria-hidden="true">→</span>
+            </button>
+            <p
+              id="feedback"
+              class="form-feedback"
+              role="status"
+              aria-live="polite"
+            ></p>
+            <noscript
+              ><p class="notice">
+                JavaScript is needed to prepare this message. Please use the
+                email or phone links.
+              </p></noscript
+            >
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <p>© <span data-year>2026</span> Cynthia's Kitchen. Made with care.</p>
+    </footer>
+  </body>
+</html>

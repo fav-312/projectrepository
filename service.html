@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Explore rice, grilled chicken and Nigerian soups on the Cynthia's Kitchen menu."
+    />
+    <title>Our Menu | Cynthia's Kitchen</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="nav-wrap">
+        <a class="brand" href="index.html">Cynthia's <span>Kitchen</span></a
+        ><button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Open navigation"
+        >
+          ☰ Menu
+        </button>
+        <nav class="nav-links" id="site-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a><a href="about.html">About us</a
+          ><a href="service.html" aria-current="page">Menu</a
+          ><a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <p class="eyebrow">Cooked fresh, served with love</p>
+          <h1>Find your new favourite.</h1>
+          <p>
+            Comforting classics and vibrant flavours, prepared fresh for your
+            table.
+          </p>
+        </div>
+      </section>
+      <section class="section" style="padding-top: 20px">
+        <div class="container">
+          <div class="menu-tools" role="group" aria-label="Filter menu dishes">
+            <button
+              class="filter-button"
+              type="button"
+              data-filter="all"
+              aria-pressed="true"
+            >
+              All dishes</button
+            ><button
+              class="filter-button"
+              type="button"
+              data-filter="rice"
+              aria-pressed="false"
+            >
+              Rice</button
+            ><button
+              class="filter-button"
+              type="button"
+              data-filter="mains"
+              aria-pressed="false"
+            >
+              Mains</button
+            ><button
+              class="filter-button"
+              type="button"
+              data-filter="soups"
+              aria-pressed="false"
+            >
+              Soups & sides
+            </button>
+          </div>
+          <div class="menu-grid">
+            <article class="menu-card" data-category="rice">
+              <img
+                src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=900&q=85"
+                alt="A serving of richly coloured jollof rice"
+                loading="lazy"
+              />
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Jollof Rice</h3>
+                  <span class="price">₦3,000</span>
+                </div>
+                <p>
+                  A beloved classic with tomatoes, pepper, onions and warming
+                  spices. Choose your favourite protein.
+                </p>
+              </div>
+            </article>
+            <article class="menu-card" data-category="rice">
+              <img
+                src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=900&q=85"
+                alt="A plate of colourful fried rice and vegetables"
+                loading="lazy"
+              />
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Fried Rice</h3>
+                  <span class="price">₦3,500</span>
+                </div>
+                <p>
+                  Fragrant rice tossed with crisp vegetables, herbs and a
+                  savoury blend of spices.
+                </p>
+              </div>
+            </article>
+            <article class="menu-card" data-category="mains">
+              <img
+                src="https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&w=900&q=85"
+                alt="Tender grilled chicken with herbs"
+                loading="lazy"
+              />
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Grilled Chicken</h3>
+                  <span class="price">₦3,200</span>
+                </div>
+                <p>
+                  Tender chicken marinated with herbs and spices, then grilled
+                  until golden and juicy.
+                </p>
+              </div>
+            </article>
+            <article class="menu-card" data-category="soups">
+              <img
+                src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85"
+                alt="A hearty bowl of traditional soup"
+                loading="lazy"
+              />
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Egusi Soup</h3>
+                  <span class="price">₦2,500</span>
+                </div>
+                <p>
+                  A hearty Nigerian soup made with ground melon seeds and
+                  vegetables. Served with your choice of meat or fish.
+                </p>
+              </div>
+            </article>
+            <article class="menu-card" data-category="soups">
+              <img
+                src="https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?auto=format&fit=crop&w=900&q=85"
+                alt="A bowl of vegetable soup served warm"
+                loading="lazy"
+              />
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Okro Soup</h3>
+                  <span class="price">₦2,500</span>
+                </div>
+                <p>
+                  Fresh okra and vegetables simmered into a comforting soup with
+                  your choice of meat or fish.
+                </p>
+              </div>
+            </article>
+            <article class="menu-card" data-category="soups">
+              <img
+                src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85"
+                alt="A smooth, freshly prepared side dish"
+                loading="lazy"
+              />
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Swallow</h3>
+                  <span class="price">₦1,000</span>
+                </div>
+                <p>
+                  A smooth, satisfying staple made from cassava, yam or
+                  plantain. Perfect with your favourite soup.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <p>© <span data-year>2026</span> Cynthia's Kitchen. Made with care.</p>
+    </footer>
+  </body>
+</html>
